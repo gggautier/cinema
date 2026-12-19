@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T10:39:44+01:00",
+  "generated_at": "2026-12-19T10:43:04+01:00",
   "source": "allocine.fr",
   "cinemas_ok": [
     "C0159",
@@ -1709,7 +1709,7 @@
             {
               "time": "10:45",
               "version": "VF",
-              "booking_url": "https://relay.mvtx.us/ticketing/dbz?code_theater=C0065&gid_entity=movie.movie._.312529&tags=Auditorium.Comfort.AirConditioning,Format.Projection.Digital,Localization.Language.French,Screen.Accessibility.Accessible,Showtime.Accessibility.Accessible,Showtime.Accessibility.Dubbed&perfd=20261219&perft=10:45"
+              "booking_url": "https://relay.mvtx.us/ticketing/dbz?code_theater=C0065&gid_entity=movie.movie._.312529&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261219&perft=10:45"
             },
             {
               "time": "13:15",
@@ -4131,12 +4131,12 @@
             {
               "time": "10:15",
               "version": "VOST",
-              "booking_url": "https://relay.mvtx.us/ticketing/dbz?code_theater=C0065&gid_entity=movie.movie._.324508&tags=Localization.Version.Original,BoostPos.Accessibilite.Nopmr,Format.Projection.Digital,Format.Projection.Laser,Auditorium.Experience.Infinite,Internal.Data.AlmostSoldOut&perfd=20261219&perft=10:15"
+              "booking_url": "https://relay.mvtx.us/ticketing/dbz?code_theater=C0065&gid_entity=movie.movie._.324508&tags=Auditorium.Comfort.AirConditioning,Auditorium.Experience.DolbyAtmos,Auditorium.Experience.Infinite,BoostPos.Accessibilite.Nopmr,Format.Projection.Digital,Format.Projection.Laser,Internal.Data.AlmostSoldOut,Localization.Version.Original&perfd=20261219&perft=10:15"
             },
             {
               "time": "13:30",
               "version": "VF",
-              "booking_url": "https://relay.mvtx.us/ticketing/dbz?code_theater=C0065&gid_entity=movie.movie._.324508&tags=Auditorium.Comfort.AirConditioning,Auditorium.Experience.DolbyAtmos,Auditorium.Experience.Infinite,BoostPos.Accessibilite.Nopmr,Format.Projection.Digital,Format.Projection.Laser,Internal.Data.AlmostSoldOut,Localization.Language.French&perfd=20261219&perft=13:30"
+              "booking_url": "https://relay.mvtx.us/ticketing/dbz?code_theater=C0065&gid_entity=movie.movie._.324508&tags=Localization.Language.French,BoostPos.Accessibilite.Nopmr,Format.Projection.Digital,Format.Projection.Laser,Auditorium.Experience.Infinite,Internal.Data.AlmostSoldOut&perfd=20261219&perft=13:30"
             },
             {
               "time": "17:15",
